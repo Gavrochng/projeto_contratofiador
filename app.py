@@ -82,8 +82,6 @@ def gerar():
 
     cidadeassinatura = request.form.get('cidadeassinatura')
     dataassinatura = request.form.get('dataassinatura')
-    nomeassinatura = request.form.get('nomeassinatura')
-    nomeassinatura2 = request.form.get('nomeassinatura2')
 
     campos = {
         '{{nome}}': nome,
@@ -125,12 +123,10 @@ def gerar():
 
         '{{cidadeassinatura}}': cidadeassinatura,
         '{{dataassinatura}}': dataassinatura,
-        '{{nomeassinatura}}': nomeassinatura,
-        '{{nomeassinatura2}}': nomeassinatura2
     }
 
     # Abre o modelo
-    doc = Document('contratolocacaoresidencialsemfiador.docx')
+    doc = Document('contratolocacaocomercialsemfiador.docx')
 
     # Substitui nos parágrafos principais
     substituir_campos(doc.paragraphs, campos)

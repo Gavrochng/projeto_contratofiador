@@ -3,13 +3,13 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>Gerador de Contrato de Locação</title>
+    <title>GERADOR DE CONTRATO DE LOCAÇÃO COMERCIAL</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 
 </head>
 
 <body>
-    <h1>GERADOR DE CONTRATO DE LOCAÇÃO</h1>
+    <h1>GERADOR DE CONTRATO DE LOCAÇÃO COMERCIAL</h1>
     <form action="/gerar" method="post">
         <fieldset>
             <legend>LOCADOR</legend>
@@ -96,10 +96,6 @@
             <input type="text" name="cidadeassinatura" placeholder="Ex.: Nova Granada/SP" required>
             <label>Data da assinatura:</label>
             <input type="text" name="dataassinatura" placeholder="Ex.: 15 de setembro de 2023" required>
-            <label>Nome do locador para assinatura:</label>
-            <input type="text" name="nomeassinatura" placeholder="Ex.: Antonio Alves dos Santos" required>
-            <label>Nome do locatário para assinatura:</label>
-            <input type="text" name="nomeassinatura2" placeholder="Ex.: Jose Roberto Carvalho" required>
         </fieldset>
 
         <button type="submit">GERAR CONTRATO</button>
