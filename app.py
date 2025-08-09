@@ -71,6 +71,17 @@ def gerar():
     ceplocacao = request.form.get('ceplocacao')
     cidadelocacao = request.form.get('cidadelocacao')
 
+    nome3 = request.form.get('nome3')
+    estadocivil3 = request.form.get('estadocivil3')
+    profissao3 = request.form.get('profissao3')
+    rg3 = request.form.get('rg3')
+    cpf3 = request.form.get('cpf3')
+    rua3 = request.form.get('rua3')
+    numero3 = request.form.get('numero3')
+    bairro3 = request.form.get('bairro3')
+    cep3 = request.form.get('cep3')
+    cidade3 = request.form.get('cidade3')
+
     preco = request.form.get('preco')
     precoextenso = request.form.get('precoextenso')
     diadopagamento = request.form.get('diadopagamento')
@@ -112,6 +123,17 @@ def gerar():
         '{{ceplocacao}}': ceplocacao,
         '{{cidadelocacao}}': cidadelocacao,
 
+        '{{nome3}}': nome3,
+        '{{estadocivil3}}': estadocivil3,
+        '{{profissao3}}': profissao3,
+        '{{rg3}}': rg3,
+        '{{cpf3}}': cpf3,
+        '{{rua3}}': rua3,
+        '{{numero3}}': numero3,
+        '{{bairro3}}': bairro3,
+        '{{cep3}}': cep3,
+        '{{cidade3}}': cidade3,
+
         '{{preco}}': preco,
         '{{precoextenso}}': precoextenso,
         '{{diadopagamento}}': diadopagamento,
@@ -126,7 +148,7 @@ def gerar():
     }
 
     # Abre o modelo
-    doc = Document('contratolocacaocomercialsemfiador.docx')
+    doc = Document('contratodelocaçãodeimovelparafinsresidenciaiscomfiador.docx')
 
     # Substitui nos parágrafos principais
     substituir_campos(doc.paragraphs, campos)
@@ -149,7 +171,7 @@ def gerar():
 
     # Monta nome com sanitização do nome do locador
     nome_sanitizado = (nome)
-    filename = f'CONTRATO DE LOCAÇÃO DE IMÓVEL PARA FINS RESIDENCIAIS sem Fiador - {nome_sanitizado}.docx'
+    filename = f'Contrato de Locação de Imovel para Fins Residenciais com Fiador - {nome_sanitizado}.docx'
 
     return send_file(buffer, as_attachment=True, download_name=filename)
 
